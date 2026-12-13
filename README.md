@@ -1,2 +1,1 @@
-# lab1-syrpo - Это текст из ветки MAIN
-
+# lab1-syrpo - Конфликт при rebase решен!
